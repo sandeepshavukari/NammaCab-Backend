@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(mvn clean *)",
+      "PowerShell(& \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\mvnw.cmd\" -f \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\pom.xml\" clean compile -DskipTests -q 2>&1 | Select-Object -Last 80)",
+      "PowerShell($out = & \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\mvnw.cmd\" -f \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\pom.xml\" clean compile -DskipTests 2>&1 | Out-String; $out.Substring\\([Math]::Max\\(0,$out.Length-4000\\)\\))",
+      "PowerShell($out = & \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\mvnw.cmd\" -f \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\pom.xml\" test 2>&1 | Out-String; $out.Substring\\([Math]::Max\\(0,$out.Length-6000\\)\\))",
+      "PowerShell($out = & \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\mvnw.cmd\" -f \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\pom.xml\" package -DskipTests 2>&1 | Out-String; $out.Substring\\([Math]::Max\\(0,$out.Length-2000\\)\\))",
+      "PowerShell(Out-Null *)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:8083/actuator/health\" -UseBasicParsing -TimeoutSec 5; \"STATUS: $\\($r.StatusCode\\) BODY: $\\($r.Content\\)\" } catch { \"ERROR: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(Get-Job *)",
+      "PowerShell($out = & \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\mvnw.cmd\" -f \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\pom.xml\" clean package -DskipTests 2>&1 | Out-String; $out.Substring\\([Math]::Max\\(0,$out.Length-1500\\)\\))",
+      "PowerShell($out = & \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\mvnw.cmd\" -f \"C:\\\\Users\\\\2486065\\\\PROJECT\\\\CabBookingManagementSystem\\\\RideBooking\\\\pom.xml\" clean package -DskipTests 2>&1 | Out-String; $out.Substring\\([Math]::Max\\(0,$out.Length-1200\\)\\))",
+      "PowerShell(Stop-Process *)"
+    ]
+  }
+}
